@@ -1,0 +1,71 @@
+body{
+    font-family: Arial;
+    background-color: #f2f2f2;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.container{
+    width: 500px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+.form-section {
+    /* width:475px; */
+    width:95%;
+}
+h1{
+    text-align: center;
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button{
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.contact{
+    background: #f4f4f4;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.actions{
+    margin-top: 10px;
+}
+
+.edit{
+    background: rgb(236, 153, 27);
+    border: none;
+    color: white;
+    width:20%;
+}
+
+.delete{
+    background: red;
+    border: none;
+    color: white;
+    width:20%;
+
+}
+.box{
+    background-color:rgb(108, 192, 80);
+    border-radius: 5px;
+    width: 25%;
+}
+.search{
+    width: 20%;
+    background-color: darkgray;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
